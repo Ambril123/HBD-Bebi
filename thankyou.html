@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Rhiane 💖</title>
+  <style>
+    body {
+      background-color: #ffe6e6; /* soft pink */
+      font-family: "Comic Sans MS", cursive;
+      text-align: center;
+      color: #d6336c;
+      padding: 50px 20px;
+      overflow: hidden;
+    }
+
+    h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    p { font-size: 1.5rem; margin: 15px 0; opacity: 0; animation: fadeIn 2s ease-in-out forwards; }
+    p:nth-of-type(1){animation-delay:1s;} 
+    p:nth-of-type(2){animation-delay:2s;} 
+    p:nth-of-type(3){animation-delay:3s;} 
+    p:nth-of-type(4){animation-delay:4s;} 
+    p:nth-of-type(5){animation-delay:5s;}
+
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    audio { margin-top: 30px; outline: none; }
+
+    /* Floating hearts */
+    .heart { position: absolute; font-size: 2rem; animation: float linear infinite; user-select: none; }
+    .heart:nth-child(1) { left: 10%; animation-duration: 5s; }
+    .heart:nth-child(2) { left: 30%; animation-duration: 6s; }
+    .heart:nth-child(3) { left: 50%; animation-duration: 4s; }
+    .heart:nth-child(4) { left: 70%; animation-duration: 5.5s; }
+    .heart:nth-child(5) { left: 90%; animation-duration: 6.5s; }
+
+    /* Click me button */
+    .nextButton {
+      margin-top: 30px;
+      padding: 12px 25px;
+      font-size: 1.3rem;
+      background-color: #d6336c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    .nextButton:hover {
+      background-color: #ff4d81;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>To my pretty babyyy!! 💖</h1>
+  <p>Happy birthdayy and happy valentines to youuu!!</p>
+  <p>Thank you for always being there for me🥰.</p>
+  <p>You make every day feel special.</p>
+  <p>I’m so grateful to have youu, Rhiane.</p>
+  <p>I hope this little surprise makes you happy hehehehe 💌.</p>
+  
+
+  
+
+  <!-- Song -->
+  <audio controls autoplay>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Click me button to go to date.html -->
+  <button class="nextButton" onclick="window.location.href='date.html'">
+    Click me 💌
+  </button>
+
+  <!-- Floating hearts -->
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+</body>
+</html>
